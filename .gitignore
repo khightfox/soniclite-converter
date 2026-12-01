@@ -1,0 +1,72 @@
+# Build outputs
+build/
+out/
+release/
+dist/
+
+# CMake / IDE / Compiler artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.o
+*.lib
+*.a
+*.exe
+*.dll
+*.exp
+*.res
+*.log
+
+# Personal settings, local DBs, temp media
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.ini
+*.tmp
+temp/
+logs/
+test_output/
+
+# Private media and secrets
+*.mp3
+*.wav
+*.ogg
+*.m4a
+*.mp4
+*.mkv
+*.flac
+*.key
+*.pfx
+*.p12
+*.pem
+.env
+
+# Unlicensed / local downloaded third-party binaries
+external/ffmpeg/win32/*.exe
+external/ffmpeg/win32/*.dll
+external/ffmpeg/win32/LICENSE.txt
+external/ffmpeg/win64/*.exe
+external/ffmpeg/win64/*.dll
+external/ffmpeg/win64/LICENSE.txt
+!external/ffmpeg/win32/README.md
+!external/ffmpeg/win64/README.md
+
+# Local development prompts and scratch files (never publish)
+SONICLITE_ANTIGRAVITY_MASTER_PROMPT.md
+*MASTER_PROMPT*.md
+
